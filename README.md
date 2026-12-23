@@ -1,146 +1,141 @@
 # Contribution Animation Gallery
 
-A visual shortlist of animated ways to display **one year of GitHub contributions** on your profile README. Browse the badges, then open the linked playground or project to preview the effect and decide which one you want.
+A hands-on gallery for choosing a new animated contribution display for the [CarlosPeterDev profile](https://github.com/CarlosPeterDev).
 
-> **50 selectable options:** 16 documented effects × 3 palettes, plus classic Snake and Pac-Man. The 48 first badges are palette variations of 16 effects—not 48 completely different animation engines.
+**These are real animated SVG previews embedded directly below** — not badges or buttons. Scroll through them and compare the motion. Click a preview's title to visit its original project.
 
-## Choose an animation
+> **Preview note:** The contribution-fx and README Arcade samples are upstream demo renders, not Carlos's personal contribution data. The current Snake preview is the animation already used on the profile. Once you choose an effect, it can be generated with your own GitHub activity.
 
-[![fx1 · github](https://img.shields.io/static/v1?label=fx1&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+## 1. Current profile animation — baseline
 
-[![fx1 · ocean](https://img.shields.io/static/v1?label=fx1&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+<p align="center">
+  <a href="https://github.com/Platane/snk">
+    <img src="https://raw.githubusercontent.com/CarlosPeterDev/CarlosPeterDev/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Current animated GitHub contribution snake" />
+  </a>
+</p>
 
-[![fx1 · sunset](https://img.shields.io/static/v1?label=fx1&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+## 2. Contribution FX — 16 animated styles
 
-[![fx2 · github](https://img.shields.io/static/v1?label=fx2&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+These previews are real animated SVG examples from [Sur1ive/contribution-fx](https://github.com/Sur1ive/contribution-fx). Each one transforms the contribution grid in a different way.
 
-[![fx2 · ocean](https://img.shields.io/static/v1?label=fx2&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">FX1 — Candlestick chart</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/fx1-dark.svg" width="100%" alt="FX1 candlestick chart animation" />
+    </td>
+    <td align="center" width="50%">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">FX2 — Weekly market chart</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/fx2-dark.svg" width="100%" alt="FX2 weekly chart animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Circuit — Glowing circuit board</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/circuit-dark.svg" width="100%" alt="Circuit board animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Neon — Neon sign</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/neon-dark.svg" width="100%" alt="Neon sign animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Life — Game of Life</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/life-dark.svg" width="100%" alt="Conway Game of Life animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Replay — Contribution time-lapse</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/replay-dark.svg" width="100%" alt="Contribution replay animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Constellation — Night sky</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/constellation-dark.svg" width="100%" alt="Constellation animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Railgun — Energy blast</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/railgun-dark.svg" width="100%" alt="Railgun energy animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Ripple — Water ripples</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/ripple-dark.svg" width="100%" alt="Ripple animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Sort — Animated sorting</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/sort-dark.svg" width="100%" alt="Sorting animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Splitflap — Departure board</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/splitflap-dark.svg" width="100%" alt="Split flap board animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Fireworks — Celebration</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/fireworks-dark.svg" width="100%" alt="Fireworks animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Naiwa — Animated character</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/naiwa-dark.svg" width="100%" alt="Naiwa character animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Equalizer — Music bars</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/equalizer-dark.svg" width="100%" alt="Equalizer animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Warp — Warp motion</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/warp-dark.svg" width="100%" alt="Warp animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/Sur1ive/contribution-fx">Gravity — Gravity motion</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/Sur1ive/contribution-fx/main/examples/gravity-dark.svg" width="100%" alt="Gravity animation" />
+    </td>
+  </tr>
+</table>
 
-[![fx2 · sunset](https://img.shields.io/static/v1?label=fx2&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+**Try it with your own username:** [Contribution FX playground](https://sur1ive.github.io/contribution-fx/) — preview themes and palettes, then copy the generated README snippet.
 
-[![circuit · github](https://img.shields.io/static/v1?label=circuit&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+## 3. README Arcade — 4 animated modes
 
-[![circuit · ocean](https://img.shields.io/static/v1?label=circuit&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+These are animated SVG previews from [ECD5A/README-Arcade](https://github.com/ECD5A/README-Arcade).
 
-[![circuit · sunset](https://img.shields.io/static/v1?label=circuit&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong><a href="https://github.com/ECD5A/README-Arcade">Lifegrid</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/ECD5A/README-Arcade/main/dist/gallery/lifegrid-dark.svg" width="100%" alt="README Arcade Lifegrid animation" />
+    </td>
+    <td align="center" width="50%">
+      <strong><a href="https://github.com/ECD5A/README-Arcade">Snake + Worm</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/ECD5A/README-Arcade/main/dist/gallery/snake-dark.svg" width="100%" alt="README Arcade snake animation" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong><a href="https://github.com/ECD5A/README-Arcade">Matrix</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/ECD5A/README-Arcade/main/dist/gallery/matrix-dark.svg" width="100%" alt="README Arcade Matrix animation" />
+    </td>
+    <td align="center">
+      <strong><a href="https://github.com/ECD5A/README-Arcade">Defrag</a></strong><br/>
+      <img src="https://raw.githubusercontent.com/ECD5A/README-Arcade/main/dist/gallery/defrag-dark.svg" width="100%" alt="README Arcade defrag animation" />
+    </td>
+  </tr>
+</table>
 
-[![neon · github](https://img.shields.io/static/v1?label=neon&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[Open the Arcade project](https://github.com/ECD5A/README-Arcade) · [Preview all modes](https://ecd5a.github.io/README-Arcade/)
 
-[![neon · ocean](https://img.shields.io/static/v1?label=neon&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+## 4. Pick your favorite
 
-[![neon · sunset](https://img.shields.io/static/v1?label=neon&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![life · github](https://img.shields.io/static/v1?label=life&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![life · ocean](https://img.shields.io/static/v1?label=life&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![life · sunset](https://img.shields.io/static/v1?label=life&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![replay · github](https://img.shields.io/static/v1?label=replay&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![replay · ocean](https://img.shields.io/static/v1?label=replay&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![replay · sunset](https://img.shields.io/static/v1?label=replay&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![constellation · github](https://img.shields.io/static/v1?label=constellation&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![constellation · ocean](https://img.shields.io/static/v1?label=constellation&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![constellation · sunset](https://img.shields.io/static/v1?label=constellation&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![railgun · github](https://img.shields.io/static/v1?label=railgun&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![railgun · ocean](https://img.shields.io/static/v1?label=railgun&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![railgun · sunset](https://img.shields.io/static/v1?label=railgun&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![ripple · github](https://img.shields.io/static/v1?label=ripple&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![ripple · ocean](https://img.shields.io/static/v1?label=ripple&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![ripple · sunset](https://img.shields.io/static/v1?label=ripple&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![sort · github](https://img.shields.io/static/v1?label=sort&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![sort · ocean](https://img.shields.io/static/v1?label=sort&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![sort · sunset](https://img.shields.io/static/v1?label=sort&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![splitflap · github](https://img.shields.io/static/v1?label=splitflap&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![splitflap · ocean](https://img.shields.io/static/v1?label=splitflap&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![splitflap · sunset](https://img.shields.io/static/v1?label=splitflap&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![fireworks · github](https://img.shields.io/static/v1?label=fireworks&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![fireworks · ocean](https://img.shields.io/static/v1?label=fireworks&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![fireworks · sunset](https://img.shields.io/static/v1?label=fireworks&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![naiwa · github](https://img.shields.io/static/v1?label=naiwa&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![naiwa · ocean](https://img.shields.io/static/v1?label=naiwa&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![naiwa · sunset](https://img.shields.io/static/v1?label=naiwa&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![equalizer · github](https://img.shields.io/static/v1?label=equalizer&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![equalizer · ocean](https://img.shields.io/static/v1?label=equalizer&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![equalizer · sunset](https://img.shields.io/static/v1?label=equalizer&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![warp · github](https://img.shields.io/static/v1?label=warp&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![warp · ocean](https://img.shields.io/static/v1?label=warp&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![warp · sunset](https://img.shields.io/static/v1?label=warp&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![gravity · github](https://img.shields.io/static/v1?label=gravity&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![gravity · ocean](https://img.shields.io/static/v1?label=gravity&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![gravity · sunset](https://img.shields.io/static/v1?label=gravity&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
-
-[![snake · classic](https://img.shields.io/static/v1?label=snake&message=classic&color=238636&style=for-the-badge)](https://github.com/Platane/snk)
-
-[![pac-man · arcade](https://img.shields.io/static/v1?label=pac-man&message=arcade&color=d4a017&style=for-the-badge)](https://abozanona.github.io/pacman-contribution-graph/)
-
-## What the effects look like
-
-The first 48 options use [contribution-fx](https://github.com/Sur1ive/contribution-fx). Its documented effects include:
-
-| Effect | Visual idea |
-|---|---|
-| `fx1`, `fx2` | Candlestick / trading-chart motion |
-| `circuit` | Circuit-board traces and glowing signals |
-| `neon` | Neon sign lighting up |
-| `life` | Conway's Game of Life |
-| `replay` | Contribution year replayed as a time-lapse |
-| `constellation` | Stars connecting into constellations |
-| `railgun` | Energy charge and shockwave |
-| `ripple` | Water-like ripples |
-| `sort` | Cells sorting into a gradient |
-| `splitflap` | Airport departure-board effect |
-| `fireworks` | Fireworks over active days |
-| `naiwa` | Animated character / meme effect |
-| `equalizer` | Music equalizer bars |
-| `warp` | Warp-style motion |
-| `gravity` | Gravity-driven movement |
-
-**Palettes:** GitHub, Ocean, Sunset. Each palette changes the colors, not the underlying effect.
-
-## Preview and compare
-
-- [Open the contribution-fx playground](https://sur1ive.github.io/contribution-fx/) — enter a GitHub username, preview effects, switch palettes and light/dark mode, then copy the generated README snippet.
-- [Open the Pac-Man contribution graph generator](https://abozanona.github.io/pacman-contribution-graph/) — configure and preview the arcade-style contribution graph.
-- [View the classic Snake generator](https://github.com/Platane/snk).
-- [View the Tetris-style contribution graph art](https://github.com/leereilly/contribution-graph-art).
-
-## Important
-
-These badges are **selection links**, not the final animated contribution images. Click a badge to open its generator/project, preview the actual animation there, and choose your favorite. Once you choose one, it can be configured for your main profile repository.
+Tell me the style name (for example, **Neon**, **Fireworks**, **Matrix**, or **Snake + Worm**). I'll then help adapt the selected animation for the main profile README using your own contribution graph.
 
 ---
 
-Made as a comparison gallery for [CarlosPeterDev](https://github.com/CarlosPeterDev).
+<sub>Animation previews are embedded from their original open-source projects. The gallery does not copy or modify their source files.</sub>
