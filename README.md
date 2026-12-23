@@ -6,105 +6,105 @@ A visual shortlist of animated ways to display **one year of GitHub contribution
 
 ## Choose an animation
 
-[![fx1 · github](https://img.shields.io/badge/fx1-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fx1 · github](https://img.shields.io/static/v1?label=fx1&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fx1 · ocean](https://img.shields.io/badge/fx1-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fx1 · ocean](https://img.shields.io/static/v1?label=fx1&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fx1 · sunset](https://img.shields.io/badge/fx1-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fx1 · sunset](https://img.shields.io/static/v1?label=fx1&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fx2 · github](https://img.shields.io/badge/fx2-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fx2 · github](https://img.shields.io/static/v1?label=fx2&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fx2 · ocean](https://img.shields.io/badge/fx2-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fx2 · ocean](https://img.shields.io/static/v1?label=fx2&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fx2 · sunset](https://img.shields.io/badge/fx2-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fx2 · sunset](https://img.shields.io/static/v1?label=fx2&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![circuit · github](https://img.shields.io/badge/circuit-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![circuit · github](https://img.shields.io/static/v1?label=circuit&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![circuit · ocean](https://img.shields.io/badge/circuit-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![circuit · ocean](https://img.shields.io/static/v1?label=circuit&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![circuit · sunset](https://img.shields.io/badge/circuit-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![circuit · sunset](https://img.shields.io/static/v1?label=circuit&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![neon · github](https://img.shields.io/badge/neon-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![neon · github](https://img.shields.io/static/v1?label=neon&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![neon · ocean](https://img.shields.io/badge/neon-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![neon · ocean](https://img.shields.io/static/v1?label=neon&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![neon · sunset](https://img.shields.io/badge/neon-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![neon · sunset](https://img.shields.io/static/v1?label=neon&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![life · github](https://img.shields.io/badge/life-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![life · github](https://img.shields.io/static/v1?label=life&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![life · ocean](https://img.shields.io/badge/life-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![life · ocean](https://img.shields.io/static/v1?label=life&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![life · sunset](https://img.shields.io/badge/life-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![life · sunset](https://img.shields.io/static/v1?label=life&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![replay · github](https://img.shields.io/badge/replay-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![replay · github](https://img.shields.io/static/v1?label=replay&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![replay · ocean](https://img.shields.io/badge/replay-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![replay · ocean](https://img.shields.io/static/v1?label=replay&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![replay · sunset](https://img.shields.io/badge/replay-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![replay · sunset](https://img.shields.io/static/v1?label=replay&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![constellation · github](https://img.shields.io/badge/constellation-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![constellation · github](https://img.shields.io/static/v1?label=constellation&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![constellation · ocean](https://img.shields.io/badge/constellation-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![constellation · ocean](https://img.shields.io/static/v1?label=constellation&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![constellation · sunset](https://img.shields.io/badge/constellation-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![constellation · sunset](https://img.shields.io/static/v1?label=constellation&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![railgun · github](https://img.shields.io/badge/railgun-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![railgun · github](https://img.shields.io/static/v1?label=railgun&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![railgun · ocean](https://img.shields.io/badge/railgun-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![railgun · ocean](https://img.shields.io/static/v1?label=railgun&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![railgun · sunset](https://img.shields.io/badge/railgun-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![railgun · sunset](https://img.shields.io/static/v1?label=railgun&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![ripple · github](https://img.shields.io/badge/ripple-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![ripple · github](https://img.shields.io/static/v1?label=ripple&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![ripple · ocean](https://img.shields.io/badge/ripple-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![ripple · ocean](https://img.shields.io/static/v1?label=ripple&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![ripple · sunset](https://img.shields.io/badge/ripple-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![ripple · sunset](https://img.shields.io/static/v1?label=ripple&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![sort · github](https://img.shields.io/badge/sort-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![sort · github](https://img.shields.io/static/v1?label=sort&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![sort · ocean](https://img.shields.io/badge/sort-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![sort · ocean](https://img.shields.io/static/v1?label=sort&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![sort · sunset](https://img.shields.io/badge/sort-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![sort · sunset](https://img.shields.io/static/v1?label=sort&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![splitflap · github](https://img.shields.io/badge/splitflap-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![splitflap · github](https://img.shields.io/static/v1?label=splitflap&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![splitflap · ocean](https://img.shields.io/badge/splitflap-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![splitflap · ocean](https://img.shields.io/static/v1?label=splitflap&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![splitflap · sunset](https://img.shields.io/badge/splitflap-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![splitflap · sunset](https://img.shields.io/static/v1?label=splitflap&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fireworks · github](https://img.shields.io/badge/fireworks-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fireworks · github](https://img.shields.io/static/v1?label=fireworks&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fireworks · ocean](https://img.shields.io/badge/fireworks-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fireworks · ocean](https://img.shields.io/static/v1?label=fireworks&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![fireworks · sunset](https://img.shields.io/badge/fireworks-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![fireworks · sunset](https://img.shields.io/static/v1?label=fireworks&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![naiwa · github](https://img.shields.io/badge/naiwa-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![naiwa · github](https://img.shields.io/static/v1?label=naiwa&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![naiwa · ocean](https://img.shields.io/badge/naiwa-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![naiwa · ocean](https://img.shields.io/static/v1?label=naiwa&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![naiwa · sunset](https://img.shields.io/badge/naiwa-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![naiwa · sunset](https://img.shields.io/static/v1?label=naiwa&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![equalizer · github](https://img.shields.io/badge/equalizer-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![equalizer · github](https://img.shields.io/static/v1?label=equalizer&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![equalizer · ocean](https://img.shields.io/badge/equalizer-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![equalizer · ocean](https://img.shields.io/static/v1?label=equalizer&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![equalizer · sunset](https://img.shields.io/badge/equalizer-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![equalizer · sunset](https://img.shields.io/static/v1?label=equalizer&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![warp · github](https://img.shields.io/badge/warp-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![warp · github](https://img.shields.io/static/v1?label=warp&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![warp · ocean](https://img.shields.io/badge/warp-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![warp · ocean](https://img.shields.io/static/v1?label=warp&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![warp · sunset](https://img.shields.io/badge/warp-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![warp · sunset](https://img.shields.io/static/v1?label=warp&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![gravity · github](https://img.shields.io/badge/gravity-%C2%B7-github-2f855a?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![gravity · github](https://img.shields.io/static/v1?label=gravity&message=github&color=2f855a&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![gravity · ocean](https://img.shields.io/badge/gravity-%C2%B7-ocean-0077b6?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![gravity · ocean](https://img.shields.io/static/v1?label=gravity&message=ocean&color=0077b6&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![gravity · sunset](https://img.shields.io/badge/gravity-%C2%B7-sunset-e76f51?style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
+[![gravity · sunset](https://img.shields.io/static/v1?label=gravity&message=sunset&color=e76f51&style=for-the-badge)](https://sur1ive.github.io/contribution-fx/)
 
-[![snake · classic](https://img.shields.io/badge/snake-%C2%B7-classic-238636?style=for-the-badge)](https://github.com/Platane/snk)
+[![snake · classic](https://img.shields.io/static/v1?label=snake&message=classic&color=238636&style=for-the-badge)](https://github.com/Platane/snk)
 
-[![pac-man · arcade](https://img.shields.io/badge/pac-man-%C2%B7-arcade-d4a017?style=for-the-badge)](https://abozanona.github.io/pacman-contribution-graph/)
+[![pac-man · arcade](https://img.shields.io/static/v1?label=pac-man&message=arcade&color=d4a017&style=for-the-badge)](https://abozanona.github.io/pacman-contribution-graph/)
 
 ## What the effects look like
 
